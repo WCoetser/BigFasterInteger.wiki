@@ -7,8 +7,8 @@
 6. cd to /home/Administrator/gmp-6.1.0
 5. Run: ./configure --disable-static --enable-shared (to make a DLL file)
 6. Run: make
-7. Watch C stuff scroll by
-8. Run: make check, to check that GMP has build as expected, all tests pass
+7. Watch C stuff scroll by.
+8. Run: "make check", to check that GMP has build as expected and all tests pass.
 9. Get the end-product libraries: copy them from C:\msys64\home\Administrator\gmp-6.1.0\.libs
 10. Check the export functions:
     run "dumpbin /exports C:\Share\GMP\.libs\libgmp-10.dll" on the "visual studio" command prompt.
