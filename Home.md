@@ -11,7 +11,7 @@
 8. Run: "make check", to check that GMP has build as expected and all tests pass.
 9. Get the end-product libraries: copy them from C:\msys64\home\Administrator\gmp-6.1.0\.libs
 10. Check the export functions:
-    run "dumpbin /exports C:\Share\GMP\.libs\libgmp-10.dll" on the "visual studio" command prompt.
+    run "dumpbin /exports .\GMP\.libs\libgmp-10.dll" on the "visual studio" command prompt.
     This showed 620 exported functions with their actual names used in DllImport(EntryPoint=...)
 11. Get the config.h file generated in the compilation process to see that defines where used. (ex. C:\msys64\home\Administrator\gmp-6.1.0\config.h). This give the define statements used to compile GMP and can help with reading the compiled code in order to create structs etc. for PInvoke.
 
