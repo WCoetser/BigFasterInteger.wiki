@@ -1,4 +1,4 @@
-#How to compile the GNU Multi-precision Library  for Windows
+#How to compile the GNU Multi Precision Arithmetic Library  for Windows
 1. Download msys2 (https://msys2.github.io/)
 2. Update msys2 (http://sourceforge.net/p/msys2/wiki/MSYS2%20introduction/)
 3. Install compiler toolchain: (On the msys2 command line). Run "pacman -S mingw-w64-x86_64-gcc" and "pacman -S autoconf make automake"
