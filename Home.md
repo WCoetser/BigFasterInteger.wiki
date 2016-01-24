@@ -9,7 +9,7 @@
 6. Run: make
 7. Watch C stuff scroll by.
 8. Run: "make check", to check that GMP has build as expected and all tests pass.
-9. Get the end-product libraries: copy them from C:\msys64\home\Administrator\gmp-6.1.0\.libs
+9. Get the end-product libraries: copy them from C:\msys64\home\Administrator\gmp-6.1.0\\.libs
 10. Check the export functions:
     run "dumpbin /exports .\GMP\.libs\libgmp-10.dll" on the "visual studio" command prompt.
     This showed 620 exported functions with their actual names used in DllImport(EntryPoint=...)
