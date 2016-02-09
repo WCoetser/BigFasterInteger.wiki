@@ -2,7 +2,7 @@
 1. Download msys2 (https://msys2.github.io/)
 2. Update msys2 (http://sourceforge.net/p/msys2/wiki/MSYS2%20introduction/)
 3. Install compiler toolchain: (On the msys2 command line). Run "pacman -S mingw-w64-x86_64-gcc" and "pacman -S autoconf make automake"
-4. Download gmp and copy to C:\msys64\home\Administrator
+4. Download gmp and copy to C:\msys64\home\Administrator (Note: "Administrator" could be your Windows username.)
 5. Run C:\msys64\mingw64_shell
 6. cd to /home/Administrator/gmp-6.1.0
 5. Run: ./configure --disable-static --enable-shared (to make a DLL file)
